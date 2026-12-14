@@ -5,13 +5,13 @@ import Nav from "./Components/Nav"
 import About from "./Components/About.jsx"
 import NameForm from "./Components/Nameform.jsx"
 import RegisterForm from "./Components/RegistrationForm.jsx"
-import UseStateExample from "./components/UseStateExample";
-import UseEffectExample from "./components/UseEffectExample";
-import UseRefExample from "./components/UseRefExample";
-import UseContextExample from "./components/UseContextExample";
-import UseReducerExample from "./components/UseReducerExample";
-import UseMemoExample from "./components/UseMemoExample";
-import UseCallbackExample from "./components/UseCallbackExample";
+import UseStateExample from "./Components/UseStateExample.jsx";
+import UseEffectExample from "./Components/UseEffectExample.jsx";
+import UseRefExample from "./Components/UseRefExample.jsx";
+import UseContextExample from "./Components/UseContextExample.jsx";
+import UseReducerExample from "./Components/UseReducerExample.jsx";
+import UseMemoExample from "./Components/UseMemoExample.jsx";
+import UseCallbackExample from "./Components/UseCallbackExample.jsx";
 
 import "./App.css";
 
